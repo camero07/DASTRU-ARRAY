@@ -1,0 +1,8 @@
+C:\Users\ACT-STUDENT\Desktop\CAMERO_TwoDimentionalArray\CAMERO_TwoDimentionalArray\bin\Debug\CAMERO_TwoDimentionalArray.exe.config
+C:\Users\ACT-STUDENT\Desktop\CAMERO_TwoDimentionalArray\CAMERO_TwoDimentionalArray\bin\Debug\CAMERO_TwoDimentionalArray.exe
+C:\Users\ACT-STUDENT\Desktop\CAMERO_TwoDimentionalArray\CAMERO_TwoDimentionalArray\bin\Debug\CAMERO_TwoDimentionalArray.pdb
+C:\Users\ACT-STUDENT\Desktop\CAMERO_TwoDimentionalArray\CAMERO_TwoDimentionalArray\obj\Debug\CAMERO_TwoDimentionalArray.csproj.AssemblyReference.cache
+C:\Users\ACT-STUDENT\Desktop\CAMERO_TwoDimentionalArray\CAMERO_TwoDimentionalArray\obj\Debug\CAMERO_TwoDimentionalArray.csproj.CoreCompileInputs.cache
+C:\Users\ACT-STUDENT\Desktop\CAMERO_TwoDimentionalArray\CAMERO_TwoDimentionalArray\obj\Debug\CAMERO_TwoDimentionalArray.exe
+C:\Users\ACT-STUDENT\Desktop\CAMERO_TwoDimentionalArray\CAMERO_TwoDimentionalArray\obj\Debug\CAMERO_TwoDimentionalArray.pdb
+C:\Users\ACT-STUDENT\Desktop\CAMERO_TwoDimentionalArray\CAMERO_TwoDimentionalArray\obj\Debug\CAMERO_TwoDimentionalArray.exe.config
